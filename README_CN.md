@@ -16,7 +16,7 @@
 
 ```bash
 # 1. 安装
-git clone https://github.com/YOUR_USERNAME/ai-video-factory.git
+git clone https://github.com/counter-eng/ai-video-factory.git
 cd ai-video-factory && pip install -r requirements.txt
 
 # 2. 配置（交互式向导 — 选一下 LLM 提供商就行）

@@ -16,7 +16,7 @@ Everything runs on your local GPU. Cloud LLM is needed for script writing (free 
 
 ```bash
 # 1. Install
-git clone https://github.com/YOUR_USERNAME/ai-video-factory.git
+git clone https://github.com/counter-eng/ai-video-factory.git
 cd ai-video-factory && pip install -r requirements.txt
 
 # 2. Setup (interactive wizard — pick your LLM provider, done)
