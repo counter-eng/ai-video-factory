@@ -1,0 +1,105 @@
+{
+    "project_id": "example_how_radar_works",
+    "workflow": "abstract",
+    "stage": "A",
+    "topic": "How Radar Works - The Physics of Seeing the Invisible",
+    "language": "en",
+    "_brand_color": "rgb(0, 180, 255), electric blue",
+    "_ori_dims": {"flux_w": 1280, "flux_h": 720},
+    "_image_backend": "comfyui",
+    "_is_short": false,
+    "_bgm_prompt": "ambient electronic, mysterious atmosphere, cinematic underscore, subtle tension",
+    "visual_style": {
+        "visual_dna": "macro shot, extreme detail, volumetric light, metallic texture, technical visualization",
+        "color_palette": "electric blue, deep navy, silver highlights",
+        "motion_style": "slow push-in, technical zoom, data visualization transitions",
+        "target_duration": 300,
+        "scene_count": 5
+    },
+    "scenes": [
+        {
+            "scene_id": 1,
+            "vo": "Every second, invisible waves travel at the speed of light, bounce off objects, and return carrying secrets about the world around us. This is radar. And the physics behind it changed everything.",
+            "flux_prompt": "photorealistic 16:9, massive radar antenna dish against twilight sky, electromagnetic waves visualized as concentric blue rings expanding outward, volumetric fog, dramatic backlighting, shot on Arri Alexa, cinematic depth of field, electric blue color grade",
+            "vo_sentences": [
+                "Every second, invisible waves travel at the speed of light, bounce off objects, and return carrying secrets about the world around us.",
+                "This is radar.",
+                "And the physics behind it changed everything."
+            ],
+            "sub_prompts": [
+                "photorealistic 16:9, radio waves visualized as luminous blue ripples propagating through dark atmosphere, particle effects, volumetric light rays, macro detail, electric blue palette",
+                "photorealistic 16:9, rotating radar antenna dish extreme close-up, metal surface reflections, rain droplets on surface, shallow depth of field, technical precision, blue-silver tones",
+                "photorealistic 16:9, wide shot of military radar installation at dusk, dramatic sky, multiple antenna arrays silhouetted, god rays through clouds, cinematic composition"
+            ],
+            "sentence_char_ratios": [0.55, 0.10, 0.35],
+            "voice_role": "narrator",
+            "voice_gender": "male",
+            "voice_emotion": "dramatic",
+            "duration_hint": 18,
+            "hero_scene": true,
+            "motion_hint": "slow dramatic push-in toward radar dish, waves expanding outward",
+            "emotion_beat": "HOOK",
+            "tension_level": 4,
+            "transition_type": "therefore",
+            "_workflow": "abstract",
+            "_cosyvoice_speed": 1.05
+        },
+        {
+            "scene_id": 2,
+            "vo": "The core principle is deceptively simple. Send out a pulse of electromagnetic energy. Wait. Listen for the echo. The time it takes to come back tells you exactly how far away the target is.",
+            "flux_prompt": "photorealistic 16:9, cross-section diagram of radar pulse traveling through atmosphere, blue energy pulse visualization, technical schematic overlay, dark background with luminous elements, data visualization aesthetic",
+            "voice_role": "narrator",
+            "voice_gender": "male",
+            "voice_emotion": "neutral",
+            "duration_hint": 16,
+            "hero_scene": false,
+            "emotion_beat": "ESCALATION",
+            "tension_level": 2,
+            "transition_type": "therefore",
+            "_workflow": "abstract"
+        },
+        {
+            "scene_id": 3,
+            "vo": "But here's the problem. The signal you send out is billions of times stronger than the echo that comes back. Imagine trying to hear a whisper during a rock concert. That's what radar engineers deal with every single day.",
+            "flux_prompt": "photorealistic 16:9, extreme contrast visualization, massive bright energy pulse on left side fading to tiny faint echo on right, logarithmic scale visualization, blue-to-dark gradient, technical infographic aesthetic, dramatic lighting",
+            "voice_role": "narrator",
+            "voice_gender": "male",
+            "voice_emotion": "serious",
+            "duration_hint": 18,
+            "hero_scene": false,
+            "emotion_beat": "CONFLICT",
+            "tension_level": 4,
+            "transition_type": "but",
+            "_workflow": "abstract"
+        },
+        {
+            "scene_id": 4,
+            "vo": "The solution? A device called a duplexer. It acts as an ultra-fast electronic switch, connecting the antenna to the transmitter during the pulse, then instantly switching to the receiver for the echo. Microsecond timing. Zero room for error.",
+            "flux_prompt": "photorealistic 16:9, intricate electronic circuit board extreme macro, duplexer switch mechanism, copper traces glowing with blue energy, solder joints in sharp focus, metallic textures, technical precision photography, shallow depth of field",
+            "voice_role": "narrator",
+            "voice_gender": "male",
+            "voice_emotion": "excited",
+            "duration_hint": 20,
+            "hero_scene": true,
+            "motion_hint": "slow macro zoom into circuit board traces, energy flowing through copper paths",
+            "emotion_beat": "BREAKTHROUGH",
+            "tension_level": 3,
+            "transition_type": "therefore",
+            "_workflow": "abstract"
+        },
+        {
+            "scene_id": 5,
+            "vo": "Physics always collects. Every radar system is a compromise between power, precision, and the fundamental limits of electromagnetic waves. We don't solve problems. We choose which ones to keep.",
+            "flux_prompt": "photorealistic 16:9, wide cinematic shot of modern phased array radar installation at golden hour, geometric antenna panels creating patterns, warm light mixing with cool blue technical elements, contemplative atmosphere, epic scale, Arri Alexa look",
+            "voice_role": "narrator",
+            "voice_gender": "male",
+            "voice_emotion": "contemplative",
+            "duration_hint": 16,
+            "hero_scene": false,
+            "emotion_beat": "REFRAME",
+            "tension_level": 2,
+            "transition_type": "therefore",
+            "_workflow": "abstract"
+        }
+    ]
+}

@@ -1,0 +1,66 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Config and secrets (IMPORTANT: never commit these)
+config.json
+.env
+*.key
+*.pem
+credentials/
+client_secret*.json
+token_*.json
+*.pickle
+
+# Output and generated files
+output/
+*.log
+
+# Temporary files
+*.tmp
+
+# Media files (too large for git)
+*.mp4
+*.wav
+*.mp3
+*.flac
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.ass
+*.srt
+
+# Model files
+*.safetensors
+*.gguf
+*.pt
+*.ckpt
+*.bin
+
+# Internal state
+.key_rotate_idx

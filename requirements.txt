@@ -1,0 +1,24 @@
+# AI Video Factory - Python Dependencies
+# ========================================
+# Core (required for all modes)
+requests>=2.28
+Pillow>=9.0
+moviepy>=2.0
+psutil>=5.9
+
+# TTS - Edge-TTS (free, no API key needed)
+edge-tts>=6.1
+
+# Traditional -> Simplified Chinese conversion (for Chinese TTS)
+opencc-python-reimplemented>=0.1
+
+# ========================================
+# Optional: CosyVoice custom voice cloning
+# gradio_client>=1.0
+
+# Optional: YouTube upload
+# requests-toolbelt>=1.0
+
+# Optional: Google Cloud Vertex AI BGM generation
+# google-auth>=2.0
+# google-auth-oauthlib>=1.0
