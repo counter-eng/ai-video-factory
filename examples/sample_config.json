@@ -1,0 +1,29 @@
+{
+  "_comment": "Minimal config for international users",
+  "llm": {
+    "base_url": "http://localhost:11434/v1",
+    "api_key": "ollama",
+    "model": "llama3.1"
+  },
+  "image": {
+    "backend": "comfyui",
+    "cloud_provider": "",
+    "cloud_api_key": ""
+  },
+  "video": {
+    "img2vid_backend": "ken_burns",
+    "cloud_video_provider": "",
+    "cloud_video_api_key": ""
+  },
+  "tts": {
+    "engine": "edge-tts",
+    "narrator_voice": "en-US-GuyNeural"
+  },
+  "bgm": {
+    "engine": "builtin"
+  },
+  "paths": {
+    "output_root": "output",
+    "ffmpeg_bin": "ffmpeg"
+  }
+}

@@ -1,0 +1,4 @@
+[console_scripts]
+aivf-generate = generate:main
+aivf-produce = produce:main
+aivf-setup = setup:main

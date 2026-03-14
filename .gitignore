@@ -1,0 +1,47 @@
+# Secrets
+.env
+config.json
+*.key
+*.pem
+credentials/
+token_*.json
+client_secret*.json
+.key_rotate_idx
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Output (large media files)
+output/
+*.mp4
+*.wav
+*.mp3
+*.avi
+
+# Voice bank (private assets)
+voice_bank/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Claude Code
+.claude/
+
+# Temp
+*.tmp
+*.bak
+*.pickle

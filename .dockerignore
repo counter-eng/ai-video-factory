@@ -1,0 +1,14 @@
+.git
+.github
+.ruff_cache
+__pycache__
+*.pyc
+*.pyo
+.env
+config.json
+output
+dist
+build
+*.egg-info
+venv
+voice_bank

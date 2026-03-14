@@ -1,0 +1,39 @@
+name: Mirror Repositories
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  mirror-gitee:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Mirror to Gitee
+        uses: Yikun/hub-mirror-action@master
+        with:
+          src: github/${{ github.repository_owner }}
+          dst: gitee/${{ secrets.GITEE_USERNAME }}
+          dst_key: ${{ secrets.GITEE_SSH_PRIVATE_KEY }}
+          dst_token: ${{ secrets.GITEE_TOKEN }}
+          account_type: repo
+          clone_style: ssh
+          static_list: ${{ github.event.repository.name }}
+          force_update: true
+          debug: true
+
+  mirror-gitcode:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Mirror to GitCode
+        uses: Yikun/hub-mirror-action@master
+        with:
+          src: github/${{ github.repository_owner }}
+          dst: gitcode/${{ secrets.GITCODE_USERNAME }}
+          dst_key: ${{ secrets.GITCODE_SSH_PRIVATE_KEY }}
+          dst_token: ${{ secrets.GITCODE_TOKEN }}
+          account_type: repo
+          clone_style: ssh
+          static_list: ${{ github.event.repository.name }}
+          force_update: true
+          debug: true

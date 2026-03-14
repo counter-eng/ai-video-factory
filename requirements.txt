@@ -1,0 +1,16 @@
+# Required (core)
+edge-tts>=6.1
+moviepy>=2.0
+mutagen>=1.47
+openai>=1.0
+opencc-python-reimplemented>=0.1
+Pillow>=10.0
+psutil>=5.9
+requests>=2.31
+srt>=3.5
+
+# Optional - uncomment based on your setup
+# torch>=2.0               # Local image/video generation
+# gradio_client>=1.0       # CosyVoice local TTS
+# google-generativeai>=0.8 # Gemini image generation
+# replicate>=1.0           # Replicate API

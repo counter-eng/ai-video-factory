@@ -1,0 +1,146 @@
+{
+  "_comment": "International edition example config. Copy to config.json and fill in your values.",
+  "llm": {
+    "_comment": "OpenAI-compatible LLM endpoint",
+    "base_url": "http://localhost:11434/v1",
+    "api_key": "ollama",
+    "model": "llama3.1",
+    "max_tokens": 4096,
+    "temperature": 0.7
+  },
+  "paths": {
+    "_comment": "Local paths",
+    "factory_root": "./",
+    "output_root": "output",
+    "comfyui_output": "/path/to/ComfyUI/output",
+    "voice_bank": "/path/to/voice_bank",
+    "ffmpeg_bin": "ffmpeg",
+    "ffprobe_bin": "ffprobe"
+  },
+  "api": {
+    "_comment": "Local service endpoints",
+    "comfyui_url": "http://127.0.0.1:8188",
+    "cosyvoice_url": "http://127.0.0.1:8000/"
+  },
+  "image": {
+    "_comment": "Image generation backend",
+    "backend": "comfyui",
+    "comfyui_url": "http://127.0.0.1:8188",
+    "cloud_provider": "",
+    "cloud_base_url": "",
+    "cloud_api_key": "",
+    "cloud_model": ""
+  },
+  "video": {
+    "_comment": "Video generation backend",
+    "img2vid_backend": "ken_burns",
+    "cloud_video_provider": "",
+    "cloud_video_api_key": "",
+    "cloud_video_endpoint": "",
+    "cloud_video_model": "",
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "codec": "libx264",
+    "bitrate": "12000k",
+    "transition_dur": 0.8,
+    "base_scale": 1.65,
+    "pix_fmt": "yuv420p"
+  },
+  "tts": {
+    "_comment": "Narration and speech",
+    "engine": "edge-tts",
+    "cloud_tts_provider": "",
+    "cloud_tts_api_key": "",
+    "custom_tts_endpoint": "",
+    "narrator_voice": "en-US-GuyNeural",
+    "narrator_voice_en": "en-US-GuyNeural",
+    "narrator_voice_zh": "zh-CN-YunxiNeural",
+    "narrator_voice_zhtw": "zh-TW-YunJheNeural",
+    "narrator_rate": "-10%",
+    "cosyvoice_speed": 1.0,
+    "cosyvoice_seed": 42
+  },
+  "bgm": {
+    "_comment": "Background music generation",
+    "engine": "builtin",
+    "cloud_bgm_provider": "",
+    "cloud_bgm_api_key": "",
+    "custom_bgm_path": "",
+    "enabled": true,
+    "backend": "local",
+    "local_bgm_dir": "assets/bgm",
+    "vo_duck_ratio": 0.15,
+    "pause_ratio": 0.45,
+    "fade_out_sec": 4.0
+  },
+  "flux": {
+    "width": 1280,
+    "height": 720,
+    "steps": 20,
+    "cfg": 1.0,
+    "sampler": "euler",
+    "scheduler": "simple",
+    "guidance": 3.5
+  },
+  "img2vid": {
+    "enabled": true,
+    "backend": "hunyuan",
+    "comfyui_url": "http://127.0.0.1:8188"
+  },
+  "abstract": {
+    "visual_dna": "macro shot, extreme detail, god rays, depth of field, metallic texture",
+    "style_suffix": "macro shot, extreme detail, god rays, depth of field, metallic texture, shot on Arri Alexa",
+    "negative": "text, watermark, logo, blurry, low quality, human face, character, person, cartoon",
+    "scene_count": 10,
+    "sub_prompt_clip_sec": 2.5,
+    "semantic_firewall": {
+      "abort_keywords": ["genocide", "ethnic cleansing", "call to arms", "overthrow government", "kill all", "exterminate"],
+      "proceed_keywords": []
+    }
+  },
+  "shorts": {
+    "enabled": true,
+    "target_duration_sec": 120,
+    "max_duration_sec": 180,
+    "scene_count_range": [6, 14],
+    "scene_duration_range": [5, 25],
+    "hook_max_sec": 5.0,
+    "flux_w": 768,
+    "flux_h": 1344,
+    "video": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 24,
+      "codec": "libx264",
+      "bitrate": "8000k",
+      "base_scale": 1.35,
+      "transition_dur": 0.4
+    }
+  },
+  "system_monitor": {
+    "enabled": true,
+    "thresholds": {
+      "min_disk_free_gb": 20,
+      "critical_disk_free_gb": 5,
+      "min_ram_free_gb": 2,
+      "gpu_mem_low_mb": 2048,
+      "gpu_mem_skip_img2vid_mb": 4096,
+      "gpu_temp_pause_c": 85
+    },
+    "cleanup": {
+      "comfyui_output_max_age_hours": 24,
+      "temp_cleanup_on_start": true,
+      "log_max_mb": 50
+    },
+    "dashboard_interval_scenes": 10
+  },
+  "validation": {
+    "stage_a_retention_threshold": 0.4,
+    "min_audio_size_bytes": 1024,
+    "min_image_size_bytes": 5000,
+    "comfyui_poll_interval_sec": 5,
+    "comfyui_poll_max_attempts": 60,
+    "retry_attempts": 3
+  }
+}

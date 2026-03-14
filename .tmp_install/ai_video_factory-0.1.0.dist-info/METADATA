@@ -1,0 +1,77 @@
+Metadata-Version: 2.4
+Name: ai-video-factory
+Version: 0.1.0
+Summary: AI Video Factory International
+Author: Counterintuitive Engineering
+License: BSL-1.1
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Requires-Dist: edge-tts>=6.1
+Requires-Dist: moviepy>=1.0
+Requires-Dist: mutagen>=1.47
+Requires-Dist: openai>=1.0
+Requires-Dist: opencc-python-reimplemented>=0.1.7
+Requires-Dist: Pillow>=10.0
+Requires-Dist: psutil>=5.9
+Requires-Dist: requests>=2.31
+Requires-Dist: srt>=3.5
+Provides-Extra: local
+Requires-Dist: torch>=2.0; extra == "local"
+Requires-Dist: gradio_client>=1.0; extra == "local"
+Provides-Extra: cloud
+Requires-Dist: google-generativeai>=0.8; extra == "cloud"
+Requires-Dist: replicate>=0.29; extra == "cloud"
+Provides-Extra: dev
+Requires-Dist: build>=1.2; extra == "dev"
+Requires-Dist: ruff>=0.6; extra == "dev"
+Dynamic: license-file
+
+# AI Video Factory International
+
+AI video production for international users. This edition keeps the codebase focused on globally accessible providers and avoids region-switching logic.
+
+## Supported Providers
+
+| Component | Providers |
+| --- | --- |
+| LLM | Ollama, OpenAI, Gemini, OpenAI-compatible APIs |
+| Image | ComfyUI + Flux, Gemini, OpenAI, Together AI, Fireworks AI, Replicate, Custom URL |
+| Video | Local HunyuanVideo, FAL.ai, Replicate, RunwayML, Ken Burns fallback |
+| TTS | Edge-TTS, local CosyVoice, Custom API |
+| BGM | Built-in pack, local ACE-Step, custom audio file |
+
+## Quick Start
+
+```bash
+git clone https://github.com/counter-eng/ai-video-factory-international.git
+cd ai-video-factory-international
+pip install -r requirements.txt
+python setup.py
+python generate_plan.py "Why do planes leave white trails?" --produce
+```
+
+Recommended starter stack:
+
+- LLM: Ollama
+- Image: Gemini or local ComfyUI
+- TTS: Edge-TTS
+- Video: Ken Burns or local HunyuanVideo
+
+## Examples
+
+- Script example: [examples/sample_script.txt](examples/sample_script.txt)
+- Minimal config: [examples/sample_config.json](examples/sample_config.json)
+- Manual production plan: [examples/minimal_plan.json](examples/minimal_plan.json)
+
+## Notes
+
+- This repository is independent from the China edition.
+- No region toggle logic is shared between editions.
+- Existing `modules/` production logic is preserved; new work should integrate around it.
+
+## License
+
+[Business Source License 1.1](LICENSE)
+
+Free for individuals and small teams (5 people or fewer). Converts to Apache License 2.0 on 2029-03-14.

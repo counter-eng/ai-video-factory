@@ -1,0 +1,55 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-video-factory"
+version = "0.1.0"
+description = "AI Video Factory International"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "BSL-1.1"}
+authors = [
+  {name = "Counterintuitive Engineering"}
+]
+dependencies = [
+  "edge-tts>=6.1",
+  "moviepy>=1.0",
+  "mutagen>=1.47",
+  "openai>=1.0",
+  "opencc-python-reimplemented>=0.1.7",
+  "Pillow>=10.0",
+  "psutil>=5.9",
+  "requests>=2.31",
+  "srt>=3.5",
+]
+
+[project.optional-dependencies]
+local = [
+  "torch>=2.0",
+  "gradio_client>=1.0",
+]
+cloud = [
+  "google-generativeai>=0.8",
+  "replicate>=0.29",
+]
+dev = [
+  "build>=1.2",
+  "ruff>=0.6",
+]
+
+[project.scripts]
+aivf-generate = "generate:main"
+aivf-produce = "produce:main"
+aivf-setup = "setup:main"
+
+[tool.setuptools]
+py-modules = ["generate", "generate_plan", "main", "produce", "produce_from_plan", "setup"]
+include-package-data = true
+license-files = ["LICENSE"]
+
+[tool.setuptools.packages.find]
+include = ["modules", "assets", "assets.*"]
+
+[tool.setuptools.package-data]
+assets = ["bgm/*.wav"]

@@ -1,0 +1,6 @@
+extend-exclude = [
+  "generate_plan.py",
+  "main.py",
+  "produce_from_plan.py",
+  "modules",
+]
